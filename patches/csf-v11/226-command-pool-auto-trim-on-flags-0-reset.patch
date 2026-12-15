@@ -22,17 +22,17 @@ v10+ only (checked at run time; v6/v7/v9 keep the old path).
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 ---
- src/panfrost/vulkan/panvk_cmd_pool.c | 66 +++++++++++++++++++++++++++
- 1 file changed, 67 insertions(+)
+ src/panfrost/vulkan/panvk_cmd_pool.c | 65 ++++++++++++++++++++++++++
+ 1 file changed, 66 insertions(+)
 
 diff --git a/src/panfrost/vulkan/panvk_cmd_pool.c b/src/panfrost/vulkan/panvk_cmd_pool.c
 index 25499266..ad185421 100644
 --- a/src/panfrost/vulkan/panvk_cmd_pool.c
 +++ b/src/panfrost/vulkan/panvk_cmd_pool.c
-@@ -108,11 +108,59 @@ panvk_cmd_pool_release_free_bos(struct panvk_cmd_pool *pool)
+@@ -108,11 +108,58 @@ panvk_cmd_pool_release_free_bos(struct panvk_cmd_pool *pool)
     }
  }
- 
+
 +/* csf-v11 226: DXVK resets its command pools with flags = 0 after every
 + * submission and never trims them, so 220 freed nothing there and each
 + * pool's free lists stayed at the largest command list it ever recorded
@@ -61,9 +61,8 @@ index 25499266..ad185421 100644
 +   out[0] = &pool->cs_bo_pool;
 +   out[1] = &pool->desc_bo_pool;
 +   out[2] = &pool->varying_bo_pool;
-+   out[3] = &pool->gs_bo_pool;
-+   out[4] = &pool->tls_bo_pool;
-+   out[5] = &pool->tls_big_bo_pool;
++   out[3] = &pool->tls_bo_pool;
++   out[4] = &pool->tls_big_bo_pool;
 +}
 +
 +static void
@@ -87,13 +86,13 @@ index 25499266..ad185421 100644
  {
     VK_FROM_HANDLE(panvk_cmd_pool, pool, commandPool);
 +   VK_FROM_HANDLE(panvk_device, device, _device);
- 
+
     const bool release_resources =
        (flags & VK_COMMAND_POOL_RESET_RELEASE_RESOURCES_BIT) != 0;
-@@ -127,6 +175,16 @@ panvk_ResetCommandPool(VkDevice _device, VkCommandPool commandPool,
+@@ -128,6 +175,16 @@ panvk_ResetCommandPool(VkDevice _device, VkCommandPool commandPool,
        return vk_common_ResetCommandPool(_device, commandPool, flags);
     }
- 
+
 +   struct panvk_bo_pool *bo_pools[PANVK_CMD_POOL_BO_POOLS];
 +   unsigned before[PANVK_CMD_POOL_BO_POOLS] = {0};
 +   const bool autotrim =
@@ -105,12 +104,12 @@ index 25499266..ad185421 100644
 +   }
 +
     VkResult result = vk_common_ResetCommandPool(_device, commandPool, flags);
- 
+
     /* The command buffer resets above splice their BOs into the pool free
-@@ -135,6 +193,14 @@ panvk_ResetCommandPool(VkDevice _device, VkCommandPool commandPool,
+@@ -136,6 +193,14 @@ panvk_ResetCommandPool(VkDevice _device, VkCommandPool commandPool,
     if (result == VK_SUCCESS && release_resources)
        panvk_cmd_pool_release_free_bos(pool);
- 
+
 +   if (result == VK_SUCCESS && autotrim) {
 +      for (unsigned i = 0; i < PANVK_CMD_POOL_BO_POOLS; i++) {
 +         const unsigned after = list_length(&bo_pools[i]->free_bos);
@@ -121,7 +120,6 @@ index 25499266..ad185421 100644
 +
     return result;
  }
- 
+
 -- 
 2.55.0
-
