@@ -1,5 +1,8 @@
 # Mali v12 (5th-gen CSF) status
 
+> **Historical scope note (2026-12-15):** The measurements below are from the earlier beta.14/beta.15 investigation and remain valid for those builds and the tested G720 MC7 device. They are not the latest v12 status. The later universal PanVK build 122h was separately reported as passing PanProbe 41/41 and PanPlay on Immortalis-G720 MC12 (Samsung Galaxy Tab S10 Ultra, Samsung Remote Test Lab). That reference result does not establish compatibility with every G720 MC12 device or kernel. In particular, the Realme GT 7 / MT6989 target still needs its GPU_ID, Kbase UAPI and on-device validation. See `profiles/g720-v12-csf.json`.
+
+
 All file:line references throughout this document are relative to the Mesa root of the beta.16 tree (Mesa 5a07217f + csf-v11 series up to 107 + jm-v9 001-003), written as `src/panfrost/...:NNN`, unless marked "beta.17 tree" (the unreleased beta.17 candidate: beta.16 + csf-v11 108-118 + android/014 + wsi/017 + jm-v9 004-005).
 
 ## Summary
