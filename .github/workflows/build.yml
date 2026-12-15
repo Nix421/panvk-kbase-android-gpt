@@ -109,8 +109,7 @@ jobs:
               assert meta["vendor"] == "Mesa"
               assert meta["libraryName"] == "libvulkan_panfrost.so"
               assert meta["minApi"] == 28
-              import re
-              assert re.fullmatch(r"[0-9]+\\.[0-9]+\\.[0-9]+(-.+)?", meta["driverVersion"]), meta["driverVersion"]
+              assert meta["driverVersion"].startswith("26.3.0-"), meta["driverVersion"]
               assert z.getinfo("meta.json").filename == "meta.json"
               assert z.getinfo(meta["libraryName"]).file_size == so.stat().st_size
           print(f"Winlator ZIP ready: {package} ({package.stat().st_size} bytes)")
