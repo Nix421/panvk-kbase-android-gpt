@@ -10,14 +10,38 @@ while [ $# -gt 0 ]; do case "$1" in
   *) echo "unknown arg $1" >&2; exit 2;;
 esac; done
 [ -n "$PROFILE" ] || { echo "--profile required" >&2; exit 2; }
-ARCH="$(python3 -c "import json;print(json.load(open('$ROOT/profiles/$PROFILE.json'))['panArch'])")"
-FRONTEND="$(python3 -c "import json;print(json.load(open('$ROOT/profiles/$PROFILE.json'))['frontend'])")"
+PROFILE_FILE="$ROOT/profiles/$PROFILE.json"
+[ -f "$PROFILE_FILE" ] || { echo "PROFILE-MISSING: $PROFILE_FILE" >&2; exit 1; }
+ARCH="$(python3 -c "import json;print(json.load(open('$PROFILE_FILE'))['panArch'])")"
+FRONTEND="$(python3 -c "import json;print(json.load(open('$PROFILE_FILE'))['frontend'])")"
 SERIES="common android kbase-common app-loader wsi"
-if [ "$FRONTEND" = "CSF" ]; then SERIES="$SERIES csf csf-v$ARCH"; else SERIES="$SERIES jm-v$ARCH"; fi
-# Universal ICD: jm-v9 sits on top of the csf-v11 series (v9 JM + v10-v14 CSF),
-# jm-v7 (Bifrost v6/v7 kbase unblock) on top of jm-v9.
-if [ "$PROFILE" = "g615-v11-csf" ]; then SERIES="$SERIES jm-v9 jm-v7"; fi
+if [ "$FRONTEND" = "CSF" ]; then
+  SERIES="$SERIES csf"
+  # The current v10-v14 implementation is carried by the shared csf-v11
+  # patch series. There are no csf-v12/csf-v13/csf-v14 directories in this
+  # repository: those profiles select PanVK arch at runtime, not patch dirs.
+  if [ "$ARCH" -ge 10 ]; then SERIES="$SERIES csf-v11"; else SERIES="$SERIES csf-v$ARCH"; fi
+else
+  SERIES="$SERIES jm-v$ARCH"
+fi
+# Build the universal ICD stack: CSF v10-v14 plus the JM v9 and Bifrost v6/v7
+# backends. Keep this identical for every CSF target profile.
+if [ "$FRONTEND" = "CSF" ] && [ "$ARCH" -ge 10 ]; then SERIES="$SERIES jm-v9 jm-v7"; fi
 echo "profile=$PROFILE arch=$ARCH frontend=$FRONTEND series: $SERIES"
+
+# Fail closed: a missing architecture family must never produce an apparently
+# successful "build" from unpatched upstream Mesa.
+for fam in $SERIES; do
+  [ -d "$ROOT/patches/$fam" ] || {
+    echo "PATCH-FAMILY-MISSING: required family '$fam' for profile '$PROFILE' is absent" >&2
+    exit 1
+  }
+  if ! find "$ROOT/patches/$fam" -maxdepth 1 -type f -name '*.patch' -print -quit | grep -q .; then
+    echo "PATCH-FAMILY-EMPTY: required family '$fam' for profile '$PROFILE' has no patches" >&2
+    exit 1
+  fi
+done
+
 git -C "$MESA" status --porcelain | head -n 5
 APPLIED=0
 for fam in $SERIES; do

@@ -42,7 +42,7 @@ index ad185421..7306fe85 100644
        return panvk_error(device, VK_ERROR_OUT_OF_HOST_MEMORY);
 @@ -129,6 +129,24 @@ panvk_cmd_pool_autotrim_enabled(struct panvk_device *dev)
  
- #define PANVK_CMD_POOL_BO_POOLS 6
+ #define PANVK_CMD_POOL_BO_POOLS 5
  
 +/* csf-v11 231: 226 kept only what the last reset gave back (+25%), so a pool
 + * whose recordings vary in size freed BOs at a light reset and allocated
@@ -102,7 +102,7 @@ index 9c173203..62e55fbc 100644
 +    * each free list got back at one reset, in this window of resets and the
 +    * previous one. */
 +   struct {
-+      uint32_t cur[6], prev[6];
++      uint32_t cur[5], prev[5];
 +      uint32_t resets;
 +   } autotrim;
  };
