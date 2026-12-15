@@ -1,1 +1,669 @@
-
+=== WinlatorMali log ===
+Captured: 2026-12-15_19-38-54
+App: 1.2.1 Bionic (23)
+Device: realme RMX5061 (MT6989)
+Android: 15 (SDK 35)
+--------- beginning of system
+12-15 19:38:16.629 29721 29721 D ActivityThread: ComponentInfo{com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity} checkFinished=false 2
+12-15 19:38:16.629 29721 29721 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+12-15 19:38:16.668 29721 29721 D VRI[XServerDisplayActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(2780, 1264), mLastSurfaceSize:Point(2780, 1264), mWidth:2780, mHeight:1264, requestedWidth:2780, requestedHeight:1264, transformHint:4, installOrientation:0, displayRotation:1, isSurfaceValid:true, attr.flag:-1920924288, tmpFrames:ClientWindowFrames{frame=[0,0][2780,1264] display=[0,0][2780,1264] parentFrame=[0,0][0,0]}, relayoutAsync:false, mSyncSeqId:0
+12-15 19:38:16.669 29721 29721 W VRI[XServerDisplayActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(2780, 1264), lastSurfaceSize:Point(2780, 1264), format:-3, blastBufferQueue:null
+12-15 19:38:16.710 29721 29721 W VRI[XServerDisplayActivity]: handleResized, msg:, frameChanged:false, configChanged:false, displayChanged:false, attachedFrameChanged:false, compatScaleChanged:false, pendingDragResizing=false
+12-15 19:38:17.209 29721 29721 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 19:38:17.261 29721 29721 W VRI[XServerDisplayActivity]: handleResized abandoned!
+--------- beginning of main
+12-15 19:38:45.396 29721   513 I RamBooster-Native: Locking physical RAM for 2000 ms...
+12-15 19:38:45.428 29721 29754 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,This com.android.internal.policy.DecorView{a0f4603 V.E...... R....... 0,0-2780,1264 alpha=1.0 viewInfo = }[XServerDisplayActivity] change focus to false
+12-15 19:38:45.439 29721 29721 D VRI[XServerDisplayActivity]: onFocusEvent true
+12-15 19:38:45.761 29721 29721 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 19:38:45.761 29721 29721 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 19:38:45.820 29721 29721 I VelocityTracker: LSQ2 speed rezero
+12-15 19:38:45.820 29721 29721 I VelocityTracker: LSQ2 speed rezero
+12-15 19:38:45.820 29721 29721 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 19:38:45.820 29721 29721 I VelocityTracker: LSQ2 speed rezero
+12-15 19:38:45.820 29721 29721 I VelocityTracker: LSQ2 speed rezero
+12-15 19:38:45.820 29721 29721 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 19:38:46.187 29721 29721 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 19:38:46.306 29721 29721 D VRI[XServerDisplayActivity]: onFocusEvent false
+12-15 19:38:46.533 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:46.541 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:46.559 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:46.562 29721 28862 I System.out: 0068:fixme:ntoskrnl:kernel_object_from_handle No constructor for type L"Section"
+12-15 19:38:46.562 29721 28862 I System.out: 02f0:err:vulkan:create_keyed_mutex Failed to create semaphore, vr -1000072003.
+12-15 19:38:46.611 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:46.613 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:46.651 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:46.656 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:46.669 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:46.674 29721 28862 I System.out: 0068:fixme:ntoskrnl:kernel_object_from_handle No constructor for type L"Section"
+12-15 19:38:46.676 29721 28862 I System.out: 02f0:err:vulkan:create_keyed_mutex Failed to create semaphore, vr -1000072003.
+12-15 19:38:46.732 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:46.740 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:46.766 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:46.770 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:46.776 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:46.779 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:46.781 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:46.787 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:46.806 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:46.811 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:46.827 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:46.837 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:46.877 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:46.881 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:46.897 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:46.905 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:46.934 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:46.941 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:46.957 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:46.965 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.033 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.038 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.047 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.049 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.057 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.061 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.062 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.074 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.152 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.166 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.170 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.180 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.199 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.213 29721 29721 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 19:38:47.225 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.245 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.249 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.310 29721 29754 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,This com.android.internal.policy.DecorView{a0f4603 V.E...... R....... 0,0-2780,1264 alpha=1.0 viewInfo = }[XServerDisplayActivity] change focus to false
+12-15 19:38:47.317 29721 29721 E OplusDisplayModeManager: has been initialized.
+12-15 19:38:47.374 29721 29721 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 19:38:47.374 29721 29721 D ScrollOptim [SceneManager]: updateCurrentActivity: mCurrentActivityName=null, isOptEnable=true, isAnimAheadEnable=true, isFrameInsertEnable=true, InsertNum=1, isEnabledForScrollChanged=false
+12-15 19:38:47.376 29721 28836 D EGLRenderer: Received state PAUSE
+12-15 19:38:47.376 29721 29721 V SystemSensorManagerExtImpl: unRegisterListener by com.winlator.cmod.XServerDisplayActivity@c5c12b
+12-15 19:38:47.378 29721 29721 D GameModeSignal: GameState set: playing=false (mode=1)
+12-15 19:38:47.378 29721 29721 D VRI[XServerDisplayActivity]: setWindowStopped stopped:true
+12-15 19:38:47.390 29721 29721 I SurfaceView: 75900896 surfaceDestroyed
+12-15 19:38:47.391 29721 28836 D EGLRenderer: Received state DESTROY_SURFACE
+12-15 19:38:47.391 29721 29721 D BLASTBufferQueue: [SurfaceView[com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity]#30](f:0,a:3) destructor()
+12-15 19:38:47.391 29721 29721 D BufferQueueConsumer: [SurfaceView[com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity]#30(BLAST Consumer)30](id:74190000001e,api:0,p:-1,c:29721) disconnect
+12-15 19:38:47.392 29721 29721 I DirectHidRumbleEngine: releaseClaim: claimCount=0, sessions=0
+12-15 19:38:47.392 29721 29721 D GameModeSignal: GameState set: playing=false (mode=1)
+12-15 19:38:47.401 29721 29721 D HWUI    : RenderProxy::destroy: this=0x7c508f0d00, mContext=0x7cb8a22000
+12-15 19:38:47.401 29721 29743 D HWUI    : SkiaOpenGLPipeline::setSurface: this=0x7c509e31c0, surface=NULL
+12-15 19:38:47.481 29721 29743 D BLASTBufferQueue: [VRI[XServerDisplayActivity]#29](f:0,a:1) destructor()
+12-15 19:38:47.481 29721 29743 D BufferQueueConsumer: [VRI[XServerDisplayActivity]#29(BLAST Consumer)29](id:74190000001d,api:0,p:-1,c:29721) disconnect
+12-15 19:38:47.489 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.492 29721 29721 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=1, smallestScreenWidthDp=425, residentWS=false, scenario=0, bounds=Rect(0, 0 - 2780, 1264), relayoutAsync=false, flags=0, newFlags=1457534248, title=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity
+12-15 19:38:47.493 29721 29721 D VRI[XServerDisplayActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(2780, 1264), mLastSurfaceSize:Point(2780, 1264), mWidth:2780, mHeight:1264, requestedWidth:2780, requestedHeight:1264, transformHint:4, installOrientation:0, displayRotation:1, isSurfaceValid:false, attr.flag:-1920924288, tmpFrames:ClientWindowFrames{frame=[0,0][2780,1264] display=[0,0][2780,1264] parentFrame=[0,0][0,0]}, relayoutAsync:false, mSyncSeqId:0
+12-15 19:38:47.499 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.504 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.506 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.510 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.514 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.517 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.528 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.530 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.541 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.565 29721   513 I RamBooster-Native: Booster Cycle Finished. Reclaimed space total: 583202857 bytes
+12-15 19:38:47.574 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.579 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.583 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.592 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.597 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.602 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.609 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.630 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.669 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.679 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.687 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.713 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.756 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.757 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.773 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.781 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.793 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.813 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.959 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.963 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.964 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.964 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.999 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.999 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:47.999 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:47.999 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.032 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.032 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.040 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.046 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.054 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.080 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.133 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.133 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.192 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.195 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.202 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.212 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.227 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.246 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.251 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.253 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.308 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.312 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.321 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.322 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.368 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.369 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.380 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.388 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.390 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.392 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.453 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.457 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.463 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.463 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.473 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.474 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.503 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.507 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.516 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.519 29721 28862 I System.out: 02f0:fixme:mfplat:transform_ProcessMessage Ignoring message 0x10000002.
+12-15 19:38:48.533 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.542 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.546 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.576 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.577 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.592 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.598 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.627 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.629 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.645 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.649 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.658 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.660 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.679 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.681 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.694 29721 28862 I System.out: 02f4:fixme:mfplat:transform_ProcessMessage Ignoring message 0x10000002.
+12-15 19:38:48.699 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.708 29721 28862 I System.out: 02f4:fixme:mfplat:transform_ProcessMessage Ignoring message 0x10000003.
+12-15 19:38:48.709 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.738 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.747 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.791 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.801 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.807 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.811 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.832 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.839 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.839 29721 28862 I System.out: 0068:fixme:ntoskrnl:kernel_object_from_handle No constructor for type L"Section"
+12-15 19:38:48.839 29721 28862 I System.out: 02f0:err:vulkan:create_keyed_mutex Failed to create semaphore, vr -1000072003.
+12-15 19:38:48.842 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.852 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.856 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.869 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.873 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.876 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.878 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.900 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.902 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.918 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.921 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.952 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.955 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:48.966 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:48.969 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.008 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.012 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.032 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.037 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.065 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.068 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.085 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.089 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.092 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.094 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.116 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.118 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.129 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.131 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.167 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.170 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.186 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.189 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.222 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.227 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.245 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.248 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.284 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.290 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.308 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.311 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.316 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.318 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.336 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.345 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.360 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.367 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.393 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.396 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.413 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.418 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.447 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.452 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.470 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.475 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.480 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.482 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.501 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.503 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.519 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.521 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.556 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.560 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.576 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.582 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.609 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.611 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.624 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.627 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.630 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.631 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.666 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.669 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.698 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.700 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.719 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.722 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.746 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.748 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.780 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.794 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.833 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.849 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.859 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.862 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.871 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.880 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.906 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.916 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.924 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.925 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.940 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.942 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:49.985 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:49.994 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.002 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.004 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.011 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.012 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.036 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.047 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.055 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.060 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.082 29721   513 I RamBoosterComponent: Boost Result: Freed 190MB
+12-15 19:38:50.082 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.098 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.100 29721 28864 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 19:38:50.101 29721 28864 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 19:38:50.101 29721 28864 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 19:38:50.104 29721 28864 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 19:38:50.104 29721 28864 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 19:38:50.105 29721 28864 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 19:38:50.111 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.117 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.138 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.141 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.147 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.149 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.177 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.192 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.215 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.220 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.240 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.247 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.271 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.279 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.285 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.291 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.299 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.314 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.340 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.348 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.357 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.357 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.365 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.366 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.415 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.421 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.428 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.435 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.458 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.467 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.479 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.487 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.521 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.534 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.544 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.545 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.555 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.556 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.588 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.599 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.602 29721 28862 I System.out: 02f0:fixme:mfplat:transform_ProcessMessage Ignoring message 0x10000002.
+12-15 19:38:50.609 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.627 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.653 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.667 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.675 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.679 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.688 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.696 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.729 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.744 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.752 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.755 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.762 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.768 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.791 29721 28862 I System.out: 02f4:fixme:mfplat:transform_ProcessMessage Ignoring message 0x10000002.
+12-15 19:38:50.792 29721 28862 I System.out: 02f4:fixme:mfplat:transform_ProcessMessage Ignoring message 0x10000003.
+12-15 19:38:50.800 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.811 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.825 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.840 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.908 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.916 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.921 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.924 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.963 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.972 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:50.980 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:50.992 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.001 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.003 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.014 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.016 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.067 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.071 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.074 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.075 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.100 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.115 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.121 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.122 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.128 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.128 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.160 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.168 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.183 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.199 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.233 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.261 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.270 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.281 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.321 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.329 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.338 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.345 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.356 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.360 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.382 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.398 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.411 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.429 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.441 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.457 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.472 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.482 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.489 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.498 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.507 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.522 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.535 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.543 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.570 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.586 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.599 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.600 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.614 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.618 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.648 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.669 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.682 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.683 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.696 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.702 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.735 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.745 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.754 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.764 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.770 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.782 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.813 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.830 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.844 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.845 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.857 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.860 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.901 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.903 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.918 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.920 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.954 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.969 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.980 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.981 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:51.994 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:51.996 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.040 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.048 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.060 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.073 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.109 29721 28864 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 19:38:52.110 29721 28864 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 19:38:52.110 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.110 29721 28864 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 19:38:52.113 29721 28864 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 19:38:52.114 29721 28864 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 19:38:52.115 29721 28864 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 19:38:52.122 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.134 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.134 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.141 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.145 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.176 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.183 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.193 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.197 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.207 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.209 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.233 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.236 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.245 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.260 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.289 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.298 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.309 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.309 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.320 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.328 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.367 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.379 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.392 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.412 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.445 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.468 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.478 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.480 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.492 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.494 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.540 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.553 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.570 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.589 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.598 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.612 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.625 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.631 29721 28862 I System.out: 02f0:fixme:mfplat:transform_ProcessMessage Ignoring message 0x10000002.
+12-15 19:38:52.635 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.653 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.671 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.684 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.685 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.695 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.697 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.709 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.734 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.751 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.768 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.783 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.796 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.820 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.832 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.851 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.856 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.870 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.872 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:52.880 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:52.889 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.350 29721 28862 I System.out: 02f4:fixme:mfplat:transform_ProcessMessage Ignoring message 0x10000002.
+12-15 19:38:53.351 29721 28862 I System.out: 02f4:fixme:mfplat:transform_ProcessMessage Ignoring message 0x10000003.
+12-15 19:38:53.386 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.387 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.390 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.393 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.437 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.440 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.498 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.500 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.516 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.518 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.520 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.522 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.560 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.565 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.583 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.585 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.623 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.625 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.641 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.648 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.650 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.652 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.687 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.689 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.704 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.712 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.763 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.768 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.784 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.788 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.792 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.795 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.825 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.829 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.847 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.850 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.854 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.857 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.895 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.898 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.914 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.917 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.962 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.967 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:53.986 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:53.994 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.000 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.001 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.025 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.031 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.050 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.052 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.089 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.105 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.119 29721 28864 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 19:38:54.120 29721 28864 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 19:38:54.120 29721 28864 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 19:38:54.122 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.132 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.132 29721 28864 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 19:38:54.133 29721 28864 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 19:38:54.133 29721 28864 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 19:38:54.139 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.142 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.167 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.169 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.184 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.187 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.190 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.193 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.229 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.234 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.250 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.253 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.300 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.304 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.320 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.324 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.330 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.334 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.365 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.367 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.380 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.384 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.431 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.433 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.446 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.449 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.452 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.454 29721 28862 I System.out: 00e8:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.489 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.495 29721 28862 I System.out: 0160:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.515 29721 28862 I System.out: warn:  D3D11_RESOURCE_MISC_SHARED_KEYEDMUTEX: not supported.
+12-15 19:38:54.517 29721 28862 I System.out: 0164:err:vulkan:import_keyed_mutex No smeaphore handle.
+12-15 19:38:54.521 29721 29721 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 19:38:54.525 29721 29721 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.MainActivity,window dying
+12-15 19:38:54.525 29721 29721 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.MainActivity,unregisterSystemUIBroadcastReceiver 
+12-15 19:38:54.525 29721 29721 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.MainActivity, unregisterSystemUIBroadcastReceiver failed java.lang.IllegalArgumentException: Receiver not registered: android.view.OplusScrollToTopManager$2@5d48174
+12-15 19:38:54.525 29721 29721 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@9fea061
+12-15 19:38:54.530 29721 29721 D HWUI    : RenderProxy::destroy: this=0x7db83a7600, mContext=0x7cb89ce000
+12-15 19:38:54.531 29721 29743 D HWUI    : SkiaOpenGLPipeline::setSurface: this=0x7db831d580, surface=NULL
+12-15 19:38:54.536 29721 29721 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 19:38:54.536 29721 29721 D ProcessHelper: Removed debug callback: com.winlator.cmod.logs.SessionLog$$ExternalSyntheticLambda3@7825aa1
+12-15 19:38:54.537 29721 29721 D GameModeSignal: GameState set: playing=false (mode=1)
+12-15 19:38:54.537 29721 29721 D PerfPriority: Priority boost: restored 1 thread(s)
+12-15 19:38:54.537 29721 29721 D PerformanceManager: Performance profile restored on game stop
+12-15 19:38:54.539 29721 28836 D EGLRenderer: Stopping renderingThread
+12-15 19:38:54.539 29721 28836 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+12-15 19:38:54.543 29721 29721 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,window dying
+12-15 19:38:54.543 29721 29721 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,unregisterSystemUIBroadcastReceiver 
+12-15 19:38:54.543 29721 29721 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity, unregisterSystemUIBroadcastReceiver failed java.lang.IllegalArgumentException: Receiver not registered: android.view.OplusScrollToTopManager$2@af8dee3
+12-15 19:38:54.544 29721 29721 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@e9f315e
+12-15 19:38:54.544 29721 29721 D OplusCursorFeedback: editorDetachFromWindow android.widget.Editor@67240e0
+12-15 19:38:54.548 29721 29721 D HWUI    : RenderProxy::destroy: this=0x7c508f0d00, mContext=0x7cb8a22000
+12-15 19:38:54.548 29721 28836 D libMEOW : meow delete tls: 0x7cb89ea000
+12-15 19:38:54.548 29721 29743 D HWUI    : SkiaOpenGLPipeline::setSurface: this=0x7c509e31c0, surface=NULL
+12-15 19:38:54.557 29721 28850 D XServerDisplayActivity: onDestroyWindow: Destroying window pukey_goddess_shot_trick-win64-shipping.exe
+12-15 19:38:54.557 29721 28850 D XServerDisplayActivity: onDestroyWindow: Destroying window pukey_goddess_shot_trick-win64-shipping.exe
+12-15 19:38:54.557 29721 28850 D XServerDisplayActivity: onDestroyWindow: Destroying window pukey_goddess_shot_trick-win64-shipping.exe
+12-15 19:38:54.562 29721 28850 D XServerDisplayActivity: onDestroyWindow: Destroying window 
+12-15 19:38:54.562 29721 28850 D XServerDisplayActivity: onDestroyWindow: Destroying window 
+12-15 19:38:54.563 29721 28850 D XServerDisplayActivity: onDestroyWindow: Destroying window wfm.exe
+12-15 19:38:54.563 29721 28850 D XServerDisplayActivity: onDestroyWindow: Destroying window wfm.exe
+12-15 19:38:54.563 29721 28850 D XServerDisplayActivity: onDestroyWindow: Destroying window wfm.exe
+12-15 19:38:54.563 29721 28850 D XServerDisplayActivity: onDestroyWindow: Destroying window wfm.exe
+12-15 19:38:54.563 29721 28850 D XServerDisplayActivity: onDestroyWindow: Destroying window 
+12-15 19:38:54.563 29721 28850 D XServerDisplayActivity: onDestroyWindow: Destroying window explorer.exe
+12-15 19:38:54.563 29721 28850 D XServerDisplayActivity: onDestroyWindow: Destroying window explorer.exe
+12-15 19:38:54.563 29721 28850 D XServerDisplayActivity: onDestroyWindow: Destroying window explorer.exe
+12-15 19:38:54.563 29721 28850 D XServerDisplayActivity: onDestroyWindow: Destroying window explorer.exe
+12-15 19:38:54.563 29721 28850 D XServerDisplayActivity: onDestroyWindow: Destroying window explorer.exe
+12-15 19:38:54.563 29721 28850 D XServerDisplayActivity: onDestroyWindow: Destroying window explorer.exe
+12-15 19:38:54.563 29721 28862 I System.out: X connection to :0 broken (explicit kill or server shutdown).
+12-15 19:38:54.563 29721 28850 D XServerDisplayActivity: onDestroyWindow: Destroying window explorer.exe
+12-15 19:38:54.563 29721 28850 D XServerDisplayActivity: onDestroyWindow: Destroying window 
+12-15 19:38:54.564 29721 28850 D XServerDisplayActivity: onDestroyWindow: Destroying window explorer.exe
+12-15 19:38:54.564 29721 29721 I Process : Sending signal. PID: 28851 SIG: 9
+12-15 19:38:54.564 29721 29721 I Process : Sending signal. PID: 28860 SIG: 9
+12-15 19:38:54.564 29721 29721 I NetworkInfoUpdate: Stopping NetworkInfoUpdateComponent...
+12-15 19:38:54.565 29721 28862 I System.out: X connection to :0 broken (explicit kill or server shutdown).
+12-15 19:38:54.565 29721 28862 I System.out: X connection to :0 broken (explicit kill or server shutdown).
