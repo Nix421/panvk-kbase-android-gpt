@@ -60,12 +60,12 @@ jobs:
           so = out / "libvulkan_panfrost.so"
           assert so.is_file() and so.stat().st_size > 0
           short = os.environ["COMMIT_SHA"][:8]
-          name = f"Mesa-PanVK-26.3.0-devel-{short}"
-          driver_version = f"Mesa 26.3.0-devel (git-{short}, G720-MC12, {date.today().isoformat()})"
+          name = f"Mesa-PanVK-G720-MC12-{short}"
+          driver_version = f"26.3.0-devel-g720-mc12-{short}"
           (out / "meta.json").write_text(json.dumps({
               "schemaVersion": 1,
               "name": name,
-              "description": f"{driver_version}: Vulkan driver for Mali GPUs on the mali_kbase kernel driver. Winlator Adrenotools package for ludashi (com.winlator.cmod).",
+              "description": f"Mesa PanVK 26.3.0-devel (git-{short}) for Immortalis-G720 MC12 on Android mali_kbase. Winlator Adrenotools package for ludashi (com.winlator.cmod).",
               "author": "panvk-kbase-android",
               "packageVersion": "26.3.2",
               "vendor": "Mesa",
@@ -94,7 +94,7 @@ jobs:
               f"Package: {name}; ARM64; minimum Android API 28.\n"
               f"SHA-256: {digest}\n"
           )
-          package = pathlib.Path("dist/panvk-g720-v12-winlator-arm64.zip")
+          package = pathlib.Path("dist/PanVK-G720-MC12-Adrenotools.zip")
           with zipfile.ZipFile(package, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as z:
               for filename in ("README-ludashi.txt", "SHA256SUMS.txt", "libvulkan_panfrost.so",
                                "meta.json", "panvk_icd.aarch64.json", "panvk_icd_abs.aarch64.json"):
@@ -104,13 +104,22 @@ jobs:
                           "meta.json", "panvk_icd.aarch64.json", "panvk_icd_abs.aarch64.json"}
               assert set(z.namelist()) == required, z.namelist()
               assert z.testzip() is None
+              meta = json.loads(z.read("meta.json"))
+              assert meta["schemaVersion"] == 1
+              assert meta["vendor"] == "Mesa"
+              assert meta["libraryName"] == "libvulkan_panfrost.so"
+              assert meta["minApi"] == 28
+              import re
+              assert re.fullmatch(r"[0-9]+\\.[0-9]+\\.[0-9]+(-.+)?", meta["driverVersion"]), meta["driverVersion"]
+              assert z.getinfo("meta.json").filename == "meta.json"
+              assert z.getinfo(meta["libraryName"]).file_size == so.stat().st_size
           print(f"Winlator ZIP ready: {package} ({package.stat().st_size} bytes)")
           print(f"Driver SHA-256: {digest}")
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: panvk-g720-v12-winlator-arm64
-          path: dist/panvk-g720-v12-winlator-arm64.zip
+          name: EXTRACT-THIS-TO-GET-INNER-PANVK-ZIP
+          path: dist/PanVK-G720-MC12-Adrenotools.zip
           if-no-files-found: error
           retention-days: 14
 
