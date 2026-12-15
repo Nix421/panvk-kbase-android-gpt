@@ -11,7 +11,6 @@ on:
 
 permissions:
   actions: read
-  issues: write
   contents: read
 
 concurrency:
@@ -22,86 +21,31 @@ jobs:
   monitor:
     runs-on: ubuntu-24.04
     steps:
-      - name: Check latest G720 build and report failures
+      - name: Check latest G720 build and report status
         uses: actions/github-script@v7
         with:
           script: |
-            const owner = context.repo.owner;
-            const repo = context.repo.repo;
+            const { owner, repo } = context.repo;
             const branch = "work/g720-mc12-bringup";
-            const title = "[PanVK monitor] G720 driver build failure";
             const { data } = await github.rest.actions.listWorkflowRuns({
-              owner,
-              repo,
-              workflow_id: "build.yml",
-              branch,
-              per_page: 1
+              owner, repo, workflow_id: "build.yml", branch, per_page: 1
             });
-
             const latest = data.workflow_runs[0];
+            core.summary.addHeading("PanVK G720 MC12 build monitor");
             if (!latest) {
-              core.info(`No build runs found for ${branch} yet.`);
-              return;
-            }
-
-            core.info(`Latest build: #${latest.run_number}, status=${latest.status}, conclusion=${latest.conclusion}`);
-            if (latest.status !== "completed") {
-              core.info("Latest build is still running; no failure to report.");
-              return;
-            }
-
-            const openIssues = await github.rest.issues.listForRepo({
-              owner,
-              repo,
-              state: "open",
-              per_page: 100
-            });
-            const incident = openIssues.data.find(issue => !issue.pull_request && issue.title === title);
-
-            if (latest.conclusion === "failure" || latest.conclusion === "timed_out") {
-              const body = [
-                "The latest automated PanVK G720 MC12 driver build has failed.",
-                "",
-                `- Branch: ${branch}`,
-                `- Run: [#${latest.run_number}](${latest.html_url})`,
-                `- Commit: [${latest.head_sha}](${latest.head_commit?.url || latest.html_url})`,
-                `- Conclusion: ${latest.conclusion}`,
-                "",
-                "Open the run and inspect the failed job logs. This issue is kept open until a newer build succeeds."
-              ].join("\n");
-
-              if (incident) {
-                core.info(`Failure issue #${incident.number} is already open; avoiding duplicate alerts.`);
-              } else {
-                const created = await github.rest.issues.create({
-                  owner,
-                  repo,
-                  title,
-                  body
-                });
-                core.warning(`PanVK build failed. Created issue #${created.data.number}: ${created.data.html_url}`);
-              }
-              core.summary.addHeading("PanVK G720 build failure");
-              core.summary.addLink(`Build #${latest.run_number} failed`, latest.html_url);
-              core.summary.addRaw(`\nCommit: ${latest.head_sha}\n`);
+              core.summary.addRaw("No driver build has been found yet.\n");
               await core.summary.write();
               return;
             }
-
-            if (latest.conclusion === "success" && incident) {
-              await github.rest.issues.createComment({
-                owner,
-                repo,
-                issue_number: incident.number,
-                body: `A newer G720 build succeeded: [run #${latest.run_number}](${latest.html_url}). Closing this monitoring alert.`
-              });
-              await github.rest.issues.update({
-                owner,
-                repo,
-                issue_number: incident.number,
-                state: "closed"
-              });
-              core.info(`Closed recovered failure issue #${incident.number} after successful build #${latest.run_number}.`);
+            const details = "Branch: " + branch + "\nRun: #" + latest.run_number +
+              "\nStatus: " + latest.status + "\nConclusion: " + (latest.conclusion || "pending") +
+              "\nCommit: " + latest.head_sha;
+            core.summary.addRaw(details + "\n\n");
+            core.summary.addLink("Open latest driver build", latest.html_url);
+            await core.summary.write();
+            if (latest.status === "completed" &&
+                (latest.conclusion === "failure" || latest.conclusion === "timed_out")) {
+              core.warning("Latest PanVK G720 build #" + latest.run_number + " failed: " + latest.html_url);
             } else {
-              core.info(`Latest build conclusion is ${latest.conclusion}; no alert state change.`);
+              core.info("Latest PanVK build #" + latest.run_number + ": " + latest.status + "/" + (latest.conclusion || "pending"));
             }
