@@ -72,27 +72,27 @@ jobs:
               "driverVersion": driver_version,
               "minApi": 28,
               "libraryName": "libvulkan_panfrost.so"
-          }, indent=2) + "\\n")
+          }, indent=2) + "\n")
           (out / "panvk_icd.aarch64.json").write_text(json.dumps({
               "file_format_version": "1.0.0",
               "ICD": {"library_path": "./libvulkan_panfrost.so", "api_version": "1.4.363"}
-          }, indent=2) + "\\n")
+          }, indent=2) + "\n")
           absolute = f"/data/data/com.winlator.cmod/files/contents/adrenotools/{name}/libvulkan_panfrost.so"
           (out / "panvk_icd_abs.aarch64.json").write_text(json.dumps({
               "file_format_version": "1.0.0",
               "ICD": {"library_path": absolute, "api_version": "1.4.363"}
-          }, indent=2) + "\\n")
+          }, indent=2) + "\n")
           digest = hashlib.sha256(so.read_bytes()).hexdigest()
-          (out / "SHA256SUMS.txt").write_text(f"{digest}  libvulkan_panfrost.so\\n")
+          (out / "SHA256SUMS.txt").write_text(f"{digest}  libvulkan_panfrost.so\n")
           (out / "README-ludashi.txt").write_text(
-              f"{driver_version}\\n"
-              "Install: Adrenotools GPU Drivers > Install > pick this ZIP.\\n"
-              f"It installs to /data/data/com.winlator.cmod/files/contents/adrenotools/{name}/\\n"
-              "Direct load (no wrapper ICD): container > Environment, add\\n"
-              f"VK_ICD_FILENAMES={absolute.replace('/libvulkan_panfrost.so', '/panvk_icd_abs.aarch64.json')}\\n"
-              "If the X11 present path fails, also add MESA_VK_WSI_DEBUG=sw.\\n"
-              f"Package: {name}; ARM64; minimum Android API 28.\\n"
-              f"SHA-256: {digest}\\n"
+              f"{driver_version}\n"
+              "Install: Adrenotools GPU Drivers > Install > pick this ZIP.\n"
+              f"It installs to /data/data/com.winlator.cmod/files/contents/adrenotools/{name}/\n"
+              "Direct load (no wrapper ICD): container > Environment, add\n"
+              f"VK_ICD_FILENAMES={absolute.replace('/libvulkan_panfrost.so', '/panvk_icd_abs.aarch64.json')}\n"
+              "If the X11 present path fails, also add MESA_VK_WSI_DEBUG=sw.\n"
+              f"Package: {name}; ARM64; minimum Android API 28.\n"
+              f"SHA-256: {digest}\n"
           )
           package = pathlib.Path("dist/panvk-g720-v12-winlator-arm64.zip")
           with zipfile.ZipFile(package, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as z:
