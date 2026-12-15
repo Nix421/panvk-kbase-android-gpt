@@ -11,10 +11,14 @@ jobs:
         run: ./scripts/fetch-mesa.sh
       - name: Verify patch applicability (g615-v11-csf)
         run: ./scripts/apply-patches.sh --profile g615-v11-csf
+      - name: Verify patch applicability (g720-v12-csf)
+        run: |
+          git -C work/mesa worktree add --detach ../mesa-g720 HEAD
+          ./scripts/apply-patches.sh --profile g720-v12-csf --mesa work/mesa-g720
       - name: Capture upstream matrix
         run: python3 scripts/capture-matrix.py --mesa work/mesa --out dist/matrix-g615-v11-csf
       - name: Static validate later (device gates run on Poco)
-        run: echo "CI produces dev artifact only; hardware validation on Poco required for beta+"
+        run: echo "CI produces dev artifact only; hardware validation on device required for beta+"
       - uses: actions/upload-artifact@v4
         with:
           name: matrix
