@@ -49,10 +49,68 @@ jobs:
           test -s dist/android-g720-v12-csf/libvulkan_panfrost.so
           file dist/android-g720-v12-csf/libvulkan_panfrost.so
           readelf -h dist/android-g720-v12-csf/libvulkan_panfrost.so
+      - name: Package Winlator Mali driver ZIP
+        env:
+          COMMIT_SHA: ${{ github.sha }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, zipfile
+          from datetime import date
+          out = pathlib.Path("dist/android-g720-v12-csf")
+          so = out / "libvulkan_panfrost.so"
+          assert so.is_file() and so.stat().st_size > 0
+          short = os.environ["COMMIT_SHA"][:8]
+          name = f"Mesa-PanVK-26.3.0-devel-{short}"
+          driver_version = f"Mesa 26.3.0-devel (git-{short}, G720-MC12, {date.today().isoformat()})"
+          (out / "meta.json").write_text(json.dumps({
+              "schemaVersion": 1,
+              "name": name,
+              "description": f"{driver_version}: Vulkan driver for Mali GPUs on the mali_kbase kernel driver. Winlator Adrenotools package for ludashi (com.winlator.cmod).",
+              "author": "panvk-kbase-android",
+              "packageVersion": "26.3.2",
+              "vendor": "Mesa",
+              "driverVersion": driver_version,
+              "minApi": 28,
+              "libraryName": "libvulkan_panfrost.so"
+          }, indent=2) + "\\n")
+          (out / "panvk_icd.aarch64.json").write_text(json.dumps({
+              "file_format_version": "1.0.0",
+              "ICD": {"library_path": "./libvulkan_panfrost.so", "api_version": "1.4.363"}
+          }, indent=2) + "\\n")
+          absolute = f"/data/data/com.winlator.cmod/files/contents/adrenotools/{name}/libvulkan_panfrost.so"
+          (out / "panvk_icd_abs.aarch64.json").write_text(json.dumps({
+              "file_format_version": "1.0.0",
+              "ICD": {"library_path": absolute, "api_version": "1.4.363"}
+          }, indent=2) + "\\n")
+          digest = hashlib.sha256(so.read_bytes()).hexdigest()
+          (out / "SHA256SUMS.txt").write_text(f"{digest}  libvulkan_panfrost.so\\n")
+          (out / "README-ludashi.txt").write_text(
+              f"{driver_version}\\n"
+              "Install: Adrenotools GPU Drivers > Install > pick this ZIP.\\n"
+              f"It installs to /data/data/com.winlator.cmod/files/contents/adrenotools/{name}/\\n"
+              "Direct load (no wrapper ICD): container > Environment, add\\n"
+              f"VK_ICD_FILENAMES={absolute.replace('/libvulkan_panfrost.so', '/panvk_icd_abs.aarch64.json')}\\n"
+              "If the X11 present path fails, also add MESA_VK_WSI_DEBUG=sw.\\n"
+              f"Package: {name}; ARM64; minimum Android API 28.\\n"
+              f"SHA-256: {digest}\\n"
+          )
+          package = pathlib.Path("dist/panvk-g720-v12-winlator-arm64.zip")
+          with zipfile.ZipFile(package, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as z:
+              for filename in ("README-ludashi.txt", "SHA256SUMS.txt", "libvulkan_panfrost.so",
+                               "meta.json", "panvk_icd.aarch64.json", "panvk_icd_abs.aarch64.json"):
+                  z.write(out / filename, arcname=filename)
+          with zipfile.ZipFile(package) as z:
+              required = {"README-ludashi.txt", "SHA256SUMS.txt", "libvulkan_panfrost.so",
+                          "meta.json", "panvk_icd.aarch64.json", "panvk_icd_abs.aarch64.json"}
+              assert set(z.namelist()) == required, z.namelist()
+              assert z.testzip() is None
+          print(f"Winlator ZIP ready: {package} ({package.stat().st_size} bytes)")
+          print(f"Driver SHA-256: {digest}")
+          PY
       - uses: actions/upload-artifact@v4
         with:
-          name: panvk-g720-v12-android-arm64
-          path: dist/android-g720-v12-csf/libvulkan_panfrost.so
+          name: panvk-g720-v12-winlator-arm64
+          path: dist/panvk-g720-v12-winlator-arm64.zip
           if-no-files-found: error
           retention-days: 14
 
