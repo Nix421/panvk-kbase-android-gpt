@@ -5,24 +5,46 @@ on:
   workflow_dispatch:
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+      - name: Install host build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential cmake meson ninja-build pkg-config python3-mako python3-yaml python3-ply python3-packaging flex bison libxcb1-dev libxcb-randr0-dev libxcb-dri3-dev libxcb-present-dev libxcb-shm0-dev libxcb-sync-dev libxcb-xfixes0-dev libx11-dev libx11-xcb-dev libxshmfence-dev
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - uses: android-actions/setup-android@v3
+      - name: Install Android NDK
+        run: |
+          sdkmanager "ndk;27.2.12479018"
+          echo "ANDROID_NDK_ROOT=$ANDROID_HOME/ndk/27.2.12479018" >> "$GITHUB_ENV"
       - name: Verify sources.lock pinned
         run: python3 -c "import json;d=json.load(open('sources.lock'));assert len(d['mesaCommit'])==40,d"
       - name: Fetch exact Mesa
         run: ./scripts/fetch-mesa.sh
       - name: Verify patch applicability (g615-v11-csf)
         run: ./scripts/apply-patches.sh --profile g615-v11-csf
-      - name: Verify patch applicability (g720-v12-csf)
+      - name: Prepare G720 Mesa worktree
+        run: git -C work/mesa worktree add --detach ../mesa-g720 HEAD
+      - name: Apply G720 v12 patch series
+        run: ./scripts/apply-patches.sh --profile g720-v12-csf --mesa work/mesa-g720
+      - name: Build G720 Android ARM64 driver
+        env:
+          MESA: work/mesa-g720
+          BDIR: build/android-g720-v12
+          DDIR: dist/android-g720-v12-csf
+          PANVK_JOBS: 2
+        run: ./scripts/build-android.sh --profile g720-v12-csf --api 29 --ndk "$ANDROID_NDK_ROOT"
+      - name: Validate Android driver binary
         run: |
-          git -C work/mesa worktree add --detach ../mesa-g720 HEAD
-          ./scripts/apply-patches.sh --profile g720-v12-csf --mesa work/mesa-g720
-      - name: Capture upstream matrix
-        run: python3 scripts/capture-matrix.py --mesa work/mesa --out dist/matrix-g615-v11-csf
-      - name: Static validate later (device gates run on Poco)
-        run: echo "CI produces dev artifact only; hardware validation on device required for beta+"
+          test -s dist/android-g720-v12-csf/libvulkan_panfrost.so
+          file dist/android-g720-v12-csf/libvulkan_panfrost.so
+          llvm-readelf -h dist/android-g720-v12-csf/libvulkan_panfrost.so
       - uses: actions/upload-artifact@v4
         with:
-          name: matrix
-          path: dist/matrix-g615-v11-csf/
+          name: panvk-g720-v12-android-arm64
+          path: dist/android-g720-v12-csf/libvulkan_panfrost.so
+          if-no-files-found: error
+          retention-days: 14
