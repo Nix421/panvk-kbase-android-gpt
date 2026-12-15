@@ -55,3 +55,26 @@ jobs:
           path: dist/android-g720-v12-csf/libvulkan_panfrost.so
           if-no-files-found: error
           retention-days: 14
+
+  report-failure:
+    name: Report build failure
+    if: ${{ always() && needs.build.result == 'failure' }}
+    needs: build
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Publish failure details in Actions summary
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          COMMIT_SHA: ${{ github.sha }}
+          BRANCH_NAME: ${{ github.ref_name }}
+        run: |
+          {
+            echo "## PanVK G720 build failed"
+            echo
+            echo "- Branch: `$BRANCH_NAME`"
+            echo "- Commit: `$COMMIT_SHA`"
+            echo "- Run: $RUN_URL"
+            echo
+            echo "Open the failed build job for the exact compiler or patch error."
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "::error title=PanVK build failed::See $RUN_URL for the failing step and logs"
