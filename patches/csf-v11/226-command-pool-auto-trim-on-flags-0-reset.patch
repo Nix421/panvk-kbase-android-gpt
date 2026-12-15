@@ -52,7 +52,7 @@ index 25499266..ad185421 100644
 +   return v && pan_arch(pdev->kmod.dev->props.gpu_id) >= 10;
 +}
 +
-+#define PANVK_CMD_POOL_BO_POOLS 6
++#define PANVK_CMD_POOL_BO_POOLS 5
 +
 +static void
 +panvk_cmd_pool_bo_pools(struct panvk_cmd_pool *pool,
