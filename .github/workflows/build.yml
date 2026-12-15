@@ -48,7 +48,7 @@ jobs:
         run: |
           test -s dist/android-g720-v12-csf/libvulkan_panfrost.so
           file dist/android-g720-v12-csf/libvulkan_panfrost.so
-          llvm-readelf -h dist/android-g720-v12-csf/libvulkan_panfrost.so
+          readelf -h dist/android-g720-v12-csf/libvulkan_panfrost.so
       - uses: actions/upload-artifact@v4
         with:
           name: panvk-g720-v12-android-arm64
