@@ -18,6 +18,21 @@ if [ "$FRONTEND" = "CSF" ]; then SERIES="$SERIES csf csf-v$ARCH"; else SERIES="$
 # jm-v7 (Bifrost v6/v7 kbase unblock) on top of jm-v9.
 if [ "$PROFILE" = "g615-v11-csf" ]; then SERIES="$SERIES jm-v9 jm-v7"; fi
 echo "profile=$PROFILE arch=$ARCH frontend=$FRONTEND series: $SERIES"
+
+# Fail closed: a missing architecture family must never produce an apparently
+# successful "build" from unpatched upstream Mesa. This is especially important
+# for planned profiles such as g720-v12-csf.
+for fam in $SERIES; do
+  [ -d "$ROOT/patches/$fam" ] || {
+    echo "PATCH-FAMILY-MISSING: required family '$fam' for profile '$PROFILE' is absent" >&2
+    exit 1
+  }
+  if ! find "$ROOT/patches/$fam" -maxdepth 1 -type f -name '*.patch' -print -quit | grep -q .; then
+    echo "PATCH-FAMILY-EMPTY: required family '$fam' for profile '$PROFILE' has no patches" >&2
+    exit 1
+  fi
+done
+
 git -C "$MESA" status --porcelain | head -n 5
 APPLIED=0
 for fam in $SERIES; do
